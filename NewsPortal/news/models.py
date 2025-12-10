@@ -34,8 +34,8 @@ class Post(models.Model):
     news = 'NW'
     articles = 'AR'
     TYPE_CHOICES = (
-        (news, 'новость'),
-        (articles, 'статья')
+        (news, 'Новость'),
+        (articles, 'Статья')
     )
     author = models.ForeignKey(Author, on_delete=models.CASCADE)
     post_type = models.CharField(max_length=2, choices=TYPE_CHOICES, default=news)
